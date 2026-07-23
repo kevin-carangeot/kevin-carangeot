@@ -1,16 +1,40 @@
-## Hi there 👋
+# Kévin Carangeot
 
-<!--
-**kevin-carangeot/kevin-carangeot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Développeur Full Stack Senior avec 10 ans d'expérience dans la conception et la refonte d'applications web. Actuellement chez **PrestaShop**, avec une forte affinité pour l'écosystème **Vue.js** et l'architecture front-end.
 
-Here are some ideas to get you started:
+📍 Angers, France • ✉️ [kevin.carangeot@gmail.com](mailto:kevin.carangeot@gmail.com) • 💼 [LinkedIn](https://linkedin.com/in/kevin-carangeot)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Projets personnels
+
+#### 🌐 [git18n](https://github.com/kevin-carangeot/git18n)
+Outil d'automatisation de la traduction et de l'internationalisation propulsé par l'IA.
+
+![Nuxt](https://img.shields.io/badge/Nuxt_4-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js_3-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+![Nuxt UI](https://img.shields.io/badge/Nuxt_UI-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+
+---
+
+#### 🖥️ [pixeldesk](https://github.com/kevin-carangeot/pixeldesk)
+Bureau virtuel interactif en 2D pour échanger et lancer des visioconférences.
+
+![Nuxt](https://img.shields.io/badge/Nuxt_3-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white)
+![Phaser](https://img.shields.io/badge/Phaser.js-E83944?style=flat-square&logo=phaser&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Pinia](https://img.shields.io/badge/Pinia-FFE56E?style=flat-square&logo=vue.js&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+---
+
+### 🛠️ Stack technique
+
+| Domaine | Technologies |
+| :--- | :--- |
+| **Front-end** | ![Vue.js](https://img.shields.io/badge/Vue.js_3-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D) ![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
+| **Back-end** | ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) |
+| **Bases de données** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-00758F?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
+| **Outils & DevOps** | ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
