@@ -19,7 +19,7 @@ Outil d'automatisation de la traduction et de l'internationalisation propulsé p
 
 ---
 
-#### 🖥️ [pixeldesk](https://github.com/kevin-carangeot/pixeldesk)
+#### 🖥️ [pixeldesk](https://github.com/kevin-carangeot/pixeldesk.io)
 Bureau virtuel interactif en 2D pour échanger et lancer des visioconférences.
 
 ![Nuxt](https://img.shields.io/badge/Nuxt_3-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white)
