@@ -8,7 +8,7 @@
 
 ### 🚀 Projets personnels
 
-#### 🌐 [git18n](https://github.com/kevin-carangeot/git18n)
+#### 🌐 [Git18n](https://github.com/kevin-carangeot/git18n)
 Outil d'automatisation de la traduction et de l'internationalisation propulsé par l'IA.
 
 ![Nuxt](https://img.shields.io/badge/Nuxt_4-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white)
@@ -19,7 +19,7 @@ Outil d'automatisation de la traduction et de l'internationalisation propulsé p
 
 ---
 
-#### 🖥️ [pixeldesk](https://github.com/kevin-carangeot/pixeldesk.io)
+#### 🖥️ [PixelDesk](https://github.com/kevin-carangeot/pixeldesk.io)
 Bureau virtuel interactif en 2D pour échanger et lancer des visioconférences.
 
 ![Nuxt](https://img.shields.io/badge/Nuxt_3-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white)
@@ -28,6 +28,20 @@ Bureau virtuel interactif en 2D pour échanger et lancer des visioconférences.
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![Pinia](https://img.shields.io/badge/Pinia-FFE56E?style=flat-square&logo=vue.js&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+
+---
+
+#### 🎴 [WeddingTCG](https://github.com/kevin-carangeot/WeddingTCG)
+Jeu de cartes mobile pour ouvrir des paquets, collectionner les invités et partager des cartes par QR code.
+
+![Nuxt](https://img.shields.io/badge/Nuxt_4-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js_3-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+![Nuxt UI](https://img.shields.io/badge/Nuxt_UI-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+
+
 ---
 
 ### 🛠️ Stack technique
@@ -37,4 +51,6 @@ Bureau virtuel interactif en 2D pour échanger et lancer des visioconférences.
 | **Front-end** | ![Vue.js](https://img.shields.io/badge/Vue.js_3-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D) ![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
 | **Back-end** | ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) |
 | **Bases de données** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-00758F?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
-| **Outils & DevOps** | ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
+| **DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| **Outils** | ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
+| **Outils IA** | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white) ![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white) |
