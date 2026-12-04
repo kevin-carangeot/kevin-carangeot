@@ -32,7 +32,7 @@ Bureau virtuel interactif en 2D pour échanger et lancer des visioconférences.
 ---
 
 #### 🎴 [WeddingTCG](https://github.com/kevin-carangeot/WeddingTCG)
-Jeu de cartes mobile pour ouvrir des paquets, collectionner les invités et partager des cartes par QR code.
+Jeu de cartes à collectionner, qui représentent les invités d'un événement, avec la possibilité de se les échanger par QR code.
 
 ![Nuxt](https://img.shields.io/badge/Nuxt_4-00DC82?style=flat-square&logo=nuxtdotjs&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js_3-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
