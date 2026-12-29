@@ -41,6 +41,18 @@ Jeu de cartes à collectionner, qui représentent les invités d'un événement,
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
 
+---
+
+#### 🏋️ [HevyTycoon](https://github.com/kevin-carangeot/HevyTycoon)
+Jeu mobile de gestion où les vraies séances de musculation, enregistrées dans Hevy, rapportent des pièces pour aménager et agrandir sa salle de sport.
+
+![Expo](https://img.shields.io/badge/Expo_58-000020?style=flat-square&logo=expo&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Skia](https://img.shields.io/badge/Skia-1389FD?style=flat-square)
+![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+
 
 ---
 
